@@ -6,23 +6,39 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		729A1E4B2FF7D04F008A30DD /* SwipeTabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 729A1E472FF7D04F008A30DD /* SwipeTabApp.swift */; };
+		729A1E4E2FF7D088008A30DD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 729A1E4D2FF7D088008A30DD /* Assets.xcassets */; };
+		729A1E502FF7D940008A30DD /* PermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 729A1E4F2FF7D217008A30DD /* PermissionManager.swift */; };
+		729A1E522FF7F060008A30DD /* EventTapManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 729A1E512FF7F055008A30DD /* EventTapManager.swift */; };
+		72FCAA812FFA4DA600ADDAF7 /* GestureRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FCAA802FFA4D9100ADDAF7 /* GestureRecognizer.swift */; };
+		72FCAA832FFA4DF600ADDAF7 /* ChromeController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FCAA822FFA4DEA00ADDAF7 /* ChromeController.swift */; };
+		72FCAA872FFA59D700ADDAF7 /* LoginItemManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FCAA862FFA59CD00ADDAF7 /* LoginItemManager.swift */; };
+		72FCAA892FFA5CA800ADDAF7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FCAA882FFA5CA300ADDAF7 /* AppDelegate.swift */; };
+		72FCAA8D2FFA5EAC00ADDAF7 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 72FCAA8C2FFA5EAC00ADDAF7 /* Carbon.framework */; };
+		72FCAA8E2FFA5F4F00ADDAF7 /* KeyCodeHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FCAA8A2FFA5E4300ADDAF7 /* KeyCodeHelper.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		729A1E0C2FF7C9D6008A30DD /* SwipeTab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwipeTab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		729A1E472FF7D04F008A30DD /* SwipeTabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeTabApp.swift; sourceTree = "<group>"; };
+		729A1E4D2FF7D088008A30DD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = SwipeTab/Assets.xcassets; sourceTree = "<group>"; };
+		729A1E4F2FF7D217008A30DD /* PermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionManager.swift; sourceTree = "<group>"; };
+		729A1E512FF7F055008A30DD /* EventTapManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventTapManager.swift; sourceTree = "<group>"; };
+		72FCAA802FFA4D9100ADDAF7 /* GestureRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureRecognizer.swift; sourceTree = "<group>"; };
+		72FCAA822FFA4DEA00ADDAF7 /* ChromeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChromeController.swift; sourceTree = "<group>"; };
+		72FCAA862FFA59CD00ADDAF7 /* LoginItemManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemManager.swift; sourceTree = "<group>"; };
+		72FCAA882FFA5CA300ADDAF7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		72FCAA8A2FFA5E4300ADDAF7 /* KeyCodeHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyCodeHelper.swift; sourceTree = "<group>"; };
+		72FCAA8C2FFA5EAC00ADDAF7 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		729A1E0E2FF7C9D6008A30DD /* SwipeTab */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SwipeTab;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		729A1E092FF7C9D6008A30DD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				72FCAA8D2FFA5EAC00ADDAF7 /* Carbon.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,8 +48,14 @@
 		729A1E032FF7C9D6008A30DD = {
 			isa = PBXGroup;
 			children = (
-				729A1E0E2FF7C9D6008A30DD /* SwipeTab */,
+				729A1E1D2FF7CC21008A30DD /* Utilities */,
+				729A1E1C2FF7CC1A008A30DD /* Models */,
+				729A1E1B2FF7CC0D008A30DD /* Managers */,
 				729A1E0D2FF7C9D6008A30DD /* Products */,
+				729A1E482FF7D04F008A30DD /* App */,
+				729A1E4A2FF7D04F008A30DD /* Views */,
+				729A1E4D2FF7D088008A30DD /* Assets.xcassets */,
+				72FCAA8B2FFA5EAC00ADDAF7 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -43,6 +65,59 @@
 				729A1E0C2FF7C9D6008A30DD /* SwipeTab.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		729A1E1B2FF7CC0D008A30DD /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				72FCAA862FFA59CD00ADDAF7 /* LoginItemManager.swift */,
+				72FCAA822FFA4DEA00ADDAF7 /* ChromeController.swift */,
+				72FCAA802FFA4D9100ADDAF7 /* GestureRecognizer.swift */,
+				729A1E512FF7F055008A30DD /* EventTapManager.swift */,
+				729A1E4F2FF7D217008A30DD /* PermissionManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		729A1E1C2FF7CC1A008A30DD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		729A1E1D2FF7CC21008A30DD /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				72FCAA8A2FFA5E4300ADDAF7 /* KeyCodeHelper.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		729A1E482FF7D04F008A30DD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				72FCAA882FFA5CA300ADDAF7 /* AppDelegate.swift */,
+				729A1E472FF7D04F008A30DD /* SwipeTabApp.swift */,
+			);
+			name = App;
+			path = SwipeTab/App;
+			sourceTree = "<group>";
+		};
+		729A1E4A2FF7D04F008A30DD /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Views;
+			path = SwipeTab/Views;
+			sourceTree = "<group>";
+		};
+		72FCAA8B2FFA5EAC00ADDAF7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				72FCAA8C2FFA5EAC00ADDAF7 /* Carbon.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +134,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				729A1E0E2FF7C9D6008A30DD /* SwipeTab */,
 			);
 			name = SwipeTab;
 			packageProductDependencies = (
@@ -109,6 +181,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				729A1E4E2FF7D088008A30DD /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +192,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				72FCAA892FFA5CA800ADDAF7 /* AppDelegate.swift in Sources */,
+				729A1E4B2FF7D04F008A30DD /* SwipeTabApp.swift in Sources */,
+				72FCAA8E2FFA5F4F00ADDAF7 /* KeyCodeHelper.swift in Sources */,
+				72FCAA812FFA4DA600ADDAF7 /* GestureRecognizer.swift in Sources */,
+				729A1E522FF7F060008A30DD /* EventTapManager.swift in Sources */,
+				729A1E502FF7D940008A30DD /* PermissionManager.swift in Sources */,
+				72FCAA872FFA59D700ADDAF7 /* LoginItemManager.swift in Sources */,
+				72FCAA832FFA4DF600ADDAF7 /* ChromeController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -248,18 +329,21 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				DEVELOPMENT_TEAM = 3CSWP57GHY;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.mariyam.SwipeTab;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -278,18 +362,21 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				DEVELOPMENT_TEAM = 3CSWP57GHY;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.mariyam.SwipeTab;
 				PRODUCT_NAME = "$(TARGET_NAME)";
