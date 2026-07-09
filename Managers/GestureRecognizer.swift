@@ -24,7 +24,7 @@ final class GestureRecognizer {
 
     /// Minimum accumulated horizontal pixels required before we consider
     /// this a deliberate swipe rather than an accidental brush.
-    private let triggerDistance: CGFloat = 60.0
+    private let triggerDistance: CGFloat = 120.0
 
     /// How many times larger horizontal movement must be than vertical
     /// movement before we treat it as a horizontal swipe.
